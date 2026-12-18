@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ENG. SEIF ELGAML">
+  <rect width="512" height="512" rx="112" fill="#0A2342"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#1B3A63" stroke-width="4"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="40">
+    <path d="M226 186 C206 158 120 156 116 208 C112 254 228 250 226 306 C224 360 130 364 108 330" stroke="#FFFFFF"/>
+    <path d="M404 160 H296 V352 H404" stroke="#FFFFFF"/>
+    <path d="M296 256 H312" stroke="#FFFFFF"/>
+    <path d="M334 256 H366" stroke="#1CC5B7"/>
+  </g>
+  <circle cx="404" cy="256" r="17" fill="#1CC5B7"/>
+  <path d="M120 410 H392" stroke="#8FD3F2" stroke-width="10" stroke-linecap="round"/>
+</svg>
